@@ -7,9 +7,9 @@ The frame is constituted by several pieces in aluminum and carbon fiber. It corr
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/explanation%20(2).jpg)
 
 
-If you are curious about the robot-motorcycle you can see below  ;-)
+> If you are curious about the robot-motorcycle you can see below  ;-)
 
-Renders of the full CAD model 
+Renders of the CAD model 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering6.JPG)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering9.JPG)
