@@ -1,12 +1,12 @@
-Welcome to the RC-Motorcycle-CAD-model wiki!
+Here you can find all the CAD files of the bike for Solid Works 2013.
 
 This part of the documentation corresponds to the frame of the robot motorcycle that I am developing. The frame do not included: the 4-poles brusshless motor, the power electronics, the on-board ARM computer, the stereo camera, the RGB-Depth sensor, and other instrumentation (wheels encoders, steering angle, IMU).
 
-The frame is constituted by several pieces in aluminum and carbon fiber. It corresponds to the Radio Control Bike kit used in RC race competitions scale 1:5 "".
+The frame is constituted by several pieces in aluminum and carbon fiber. It corresponds to the Radio Control Bike kit used in RC race competitions scale 1:5 "Dean Tech GT913".
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/explanation%20(2).jpg)
 
-Renders of the full CAD model (you can download and rehuse it  ;-)
+Renders of the full CAD model (you can download and use it  ;-)
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering6.JPG)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering9.JPG)
