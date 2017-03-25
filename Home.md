@@ -6,16 +6,20 @@ The frame is constituted by several pieces in aluminum and carbon fiber. It corr
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/explanation%20(2).jpg)
 
+Renders of the full CAD model (you can download and rehuse it  ;-)
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering6.JPG)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Rendering9.JPG)
 
+Tailor made wheel speed sensors
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_3019.JPG)
 
+Assembly of the electrical harness for traction control and the ARM computer
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Artistica.jpg)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4266.JPG)
 
+First test of the stereo vision system
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/MiniBike_Stereo%203.jpg)
 
 
