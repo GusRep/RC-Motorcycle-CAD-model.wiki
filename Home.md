@@ -18,7 +18,6 @@ Tailor made wheel speed sensors
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_3019.JPG)
 
 Tailor made steering angle sensor
-![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/WP_20160614_11_42_03_Rich.jpg)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4257.JPG)
 
