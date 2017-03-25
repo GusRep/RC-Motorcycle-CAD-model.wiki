@@ -17,12 +17,31 @@ Renders of the CAD model
 Tailor made wheel speed sensors
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_3019.JPG)
 
+Tailor made steering angle sensor
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/WP_20160614_11_42_03_Rich.jpg)
+
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4257.JPG)
+
+
 Assembly of the electrical harness for traction control and the ARM computer
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/BEC%20and%20Motor.JPG)
+
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4589.JPG)
+
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/Artistica.jpg)
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4266.JPG)
 
 First test of the stereo vision system (myself being stereo on the right screen)
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/MiniBike_Stereo%203.jpg)
+
+Troubleshooting:
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0628.JPG)
+
+Different setups:
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0611.JPG)
+
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0633.JPG)
+
 
 
