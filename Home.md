@@ -22,7 +22,7 @@ Assembly of the electrical harness for traction control and the ARM computer
 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/DSCN4266.JPG)
 
-First test of the stereo vision system
+First test of the stereo vision system (myself being stereo on the right screen)
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/MiniBike_Stereo%203.jpg)
 
 
