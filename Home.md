@@ -37,7 +37,8 @@ First test of the stereo vision system (myself being stereo on the right screen)
 Troubleshooting:
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0628.JPG)
 
-# Different setups: First generation
+# Different setups: 
+First generation
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0611.JPG)
 
 Second generation 
