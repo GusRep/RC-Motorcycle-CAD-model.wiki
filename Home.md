@@ -37,10 +37,18 @@ First test of the stereo vision system (myself being stereo on the right screen)
 Troubleshooting:
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0628.JPG)
 
-Different setups:
+# Different setups: First generation
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0611.JPG)
 
+Second generation 
 ![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/IMG_0633.JPG)
+
+Third generation 
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/3th%20gen%2002.jpg)
+
+3th gen - Outriggers test
+![](https://github.com/GusRep/RC-Motorcycle-CAD-model/blob/master/3th%20gen%2001.jpg)
+
 
 
 
